@@ -1,0 +1,10 @@
+*{
+    margin: 0; /* remove o espaçamento de fora do elemento*/
+    padding: 0;/*remove o espaçamento interno*/
+    /* Define sobre o tamanhos dos itens para evitar sobreposição */
+    box-sizing:  border-box;
+    /* Define a fonte */
+    font-family: Arial, Helvetica, sans-serif;
+    /* Define o tamanho da fonte */
+    font-size: 16px;
+}

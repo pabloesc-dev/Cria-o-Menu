@@ -1,0 +1,60 @@
+
+/*===================== Estilo para o cabeçalho ===================*/
+
+header{
+    /*Define a cor de fundo da barra de navegação */
+    background-color: #333;
+    color: #fff;
+    /*Define o espaça,metno interno dos elementos */
+    padding: 10px;
+    /*Desloca elemento do grupo eonde esta insirido */
+    position: relative;
+    /*Exibi os itens lada a lado */
+    display: flex;
+    /*Centraliza na horizontal */
+    align-items: center;
+    
+}
+
+/*===================== Estilo para logo ========================== */
+#logo{
+    /*define a altura do logo*/
+    height: 50px;
+
+    /*define a largura do logo*/
+    width: 50px;
+
+}
+/*============== Estilo para o menu de navegação =======================*/
+nav ul{
+    /*Remove  itens de lista, tópicos*/
+    list-style: none;
+    display: flex;
+    /*espaço nos elementos internos ao elemento pai*/
+    gap: 20px;
+
+}
+nav ul li a {
+    /*Remove underline do texto*/
+    text-decoration: none;
+    color: #fff;
+    /* espaçamento interno do elemento com 10px para cima e para baixo e 20px para a direita e para a esquerda*/
+    padding: 10px 20px;
+}
+nav ul li a:hover{
+    border-bottom: solid 6px #70a340;
+    background-color: #4d4e47;
+}
+
+/* ============================ */
+.menu-toggle{
+    width: 1px;
+    height: 1px;
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+.menu-icon{
+    display: none;
+    
+}
